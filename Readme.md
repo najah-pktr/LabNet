@@ -18,78 +18,37 @@ LabNet is a lightweight LAN-based chat application designed for classroom or lab
 
 ---
 
-## 💻 Quick Start
+## 💻 Quick Start (One-Click Setup)
 
-### 1. Download / Copy
-
-Clone or copy this folder to a shared location accessible by all lab PCs, for example:
-
-```
-\\chs-1\D$\labnet
-```
-
-> ⚠️ **Note:** Running Node.js from a UNC path may not work on some systems. If needed, copy locally to the host PC.
-
----
-
-### 2. Start the Server
-
-On the PC that will host the server:
+Open your terminal (macOS/Linux) or Git Bash / WSL (Windows) and paste this single command to download, install dependencies, and launch LabNet instantly:
 
 ```bash
-cd \\chs-1\D$\labnet
-node server.js
+curl -sSL [https://raw.githubusercontent.com/najah-pktr/LabNet/main/install.sh](https://raw.githubusercontent.com/najah-pktr/LabNet/main/install.sh) | bash
 ```
 
-* The terminal will show the IP addresses for your LAN, for example:
+💻 Manual Setup
+If you prefer to run it manually or use Windows Command Prompt/PowerShell:
 
-```
-http://192.168.20.14:3000
-```
+1. Prerequisites
+Ensure you have Node.js installed (Download from https://nodejs.org/).
 
-> ⚠️ Make sure firewall permissions allow incoming connections on the chosen port (`3000` by default).
+2. Start the Server
+Bash
+git clone [https://github.com/najah-pktr/LabNet.git](https://github.com/najah-pktr/LabNet.git)
+cd LabNet
+npm install
+npm start
+The terminal will show the IP addresses for your LAN, for example: http://192.168.20.14:3000
 
----
+⚠️ Make sure firewall permissions allow incoming connections on the chosen port (3000 by default).
 
-### 3. Connect from Any PC
+🛠 Stack
+Backend: Node.js + Express (static file server)
 
-Open the displayed URL in a web browser on any PC connected to the same LAN.
+Realtime: Socket.IO (WebSocket events)
 
-Everyone connected can now chat immediately.
+Frontend: Vanilla HTML/CSS/JS (no build step, no framework)
 
----
-
-## 🛠 Stack
-
-* **Backend:** Node.js + Express (static file server)
-* **Realtime:** Socket.IO (WebSocket events)
-* **Frontend:** Vanilla HTML/CSS/JS (no build step, no framework)
-
----
-
-## 🌐 Notes
-
-* Designed for **LAN environments**; no internet required
-* Admin rights may be needed to:
-
-  * Open firewall ports (default: `3000`)
-  * Allow hosting PC to be accessible by others
-* Works best when run on a single hosting PC shared with others
-
----
-
-## 📦 Contributing
-
-Contributions are welcome! You can:
-
-* Report issues or suggest features
-* Fork the repository and submit pull requests
-* Improve UI/UX, add new features, or enhance security
-
----
-
-## ⚖ License
-
+⚖ License
 MIT — free to use, modify, and distribute.
-
 Built for DHIU. Open to the world.
